@@ -11,7 +11,7 @@ import (
 )
 
 var NGROK_URL string = "https://golandbotapi.herokuapp.com"
-var BOT_TOKEN string = ""
+var BOT_TOKEN string = "7606266399:AAHoumwKhnGM8OB0QjYpY5KWizv5dA5x2KQ"
 
 func main() {
 
@@ -212,4 +212,5 @@ func main() {
 		port = "3000" // Default port if not specified
 	}
 	app.Listen(":" + port)
+
 }
